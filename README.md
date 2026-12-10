@@ -75,6 +75,26 @@ A couple of choices worth knowing about:
 
 boink is a tool for saving media you have the right to download: your own uploads, Creative Commons and public-domain videos, content whose license allows it. Respect copyright and each site's terms of service.
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+
+- **What gets signed:** only files built from this repository's source code: `boink.exe` and the `boink_x.y.z_x64-setup.exe` installer. Every signed build is produced by [`release.yml`](.github/workflows/release.yml) on GitHub-hosted runners, from a tagged commit on `main`.
+- **What doesn't:** the bundled [yt-dlp](https://github.com/yt-dlp/yt-dlp) and [FFmpeg](https://github.com/BtbN/FFmpeg-Builds) executables are upstream builds, shipped as their projects publish them and not signed by us. Their exact versions are pinned in [`sidecars.json`](sidecars.json) and listed in each release's notes.
+- **Committers and reviewers:** [@w-felipe360](https://github.com/w-felipe360). Changes from anyone else come in as pull requests and are reviewed before they're merged.
+- **Approvers:** [@w-felipe360](https://github.com/w-felipe360) approves every signing request.
+
+All team members use multi-factor authentication for GitHub and SignPath.
+
+### Privacy
+
+This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. In practice boink makes two kinds of requests:
+
+- **Downloads.** It fetches the links you paste, from the sites they point to, through yt-dlp. Those sites see the request the way they'd see your browser's, under their own privacy policies.
+- **Update check.** When it opens, and when you click *check for updates*, it reads [`latest.json`](https://github.com/w-felipe360/boink/releases/latest/download/latest.json) from this repository's GitHub releases and, if there's a newer version, downloads its installer from there. Nothing about you or your downloads is sent. GitHub's [privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) applies to those requests.
+
+boink has no accounts, analytics or telemetry. Your settings stay on your computer.
+
 ## License
 
 boink is [MIT licensed](LICENSE). The installer also bundles yt-dlp (Unlicense), FFmpeg (GPL-3.0) and other components under their own licenses; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).

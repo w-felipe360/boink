@@ -126,6 +126,8 @@ jobs:
           - FFmpeg \`${ffmpeg}\` ([BtbN](https://github.com/BtbN/FFmpeg-Builds) GPL build, source at [git.ffmpeg.org](https://git.ffmpeg.org/ffmpeg.git) for the commit after \`-g\`), see [THIRD-PARTY-NOTICES.md](https://github.com/${{ github.repository }}/blob/v${version}/THIRD-PARTY-NOTICES.md)
 
           SHA-256 \`boink_${version}_x64-setup.exe\`: \`${sha}\`
+
+          [Code signing policy](https://github.com/${{ github.repository }}/blob/main/README.md#code-signing-policy)
           EOF
           cat notes.md
 

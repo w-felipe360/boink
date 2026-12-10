@@ -80,6 +80,12 @@ O modo "sem som" pega um stream só de vídeo quando o site oferece. Quando não
 
 O boink serve pra salvar mídia que você tem direito de baixar, como os seus próprios vídeos, conteúdo Creative Commons ou em domínio público e material cuja licença permite. Respeite os direitos autorais e os termos de uso de cada site.
 
+## Política de assinatura de código (Code signing policy)
+
+Assinatura de código gratuita fornecida pela [SignPath.io](https://about.signpath.io), certificado da [SignPath Foundation](https://signpath.org).
+
+A política completa, com quem aprova cada assinatura e o que o boink acessa na rede, está no [README em inglês](README.md#code-signing-policy). Em resumo: só são assinados o `boink.exe` e o instalador, que o GitHub Actions compila a partir deste repositório. O yt-dlp e o FFmpeg vão no instalador do jeito que os próprios projetos publicam, sem assinatura nossa. O boink não tem conta, analytics nem telemetria. Fora os links que você cola, ele só acessa o GitHub para procurar atualizações.
+
 ## Licença
 
 O boink usa a [licença MIT](LICENSE). O instalador também traz o yt-dlp (Unlicense), o FFmpeg (GPL-3.0) e outros componentes, cada um com a sua licença. A lista completa está em [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
